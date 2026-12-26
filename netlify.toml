@@ -1,0 +1,19 @@
+[build]
+  publish = "."
+
+[[edge_functions]]
+  path = "/og-image"
+  function = "og-image"
+
+[[edge_functions]]
+  path = "/og-image/*"
+  function = "og-image"
+
+[[edge_functions]]
+  path = "/*"
+  function = "article-seo"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
